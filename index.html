@@ -102,7 +102,8 @@
  }
  $("filters").addEventListener("scroll",updateFilterControls,{passive:true});
  $("filtersLeft").addEventListener("click",()=> $("filters").scrollBy({left:-220,behavior:"smooth"}));
- $("filtersRight").addEventListener("click",()=> $("filters").scrollBy({left:220,behavior:"smooth"}));\n $("filtersNudge").addEventListener("click",()=> $("filters").scrollBy({left:180,behavior:"smooth"}));
+ $("filtersRight").addEventListener("click",()=> $("filters").scrollBy({left:220,behavior:"smooth"}));
+ $("filtersNudge").addEventListener("click",()=> $("filters").scrollBy({left:180,behavior:"smooth"}));
  window.addEventListener("resize",updateFilterControls);
  function renderPosts(){
    const list=posts.filter(p=>(category==="Todos"||p.category===category));
